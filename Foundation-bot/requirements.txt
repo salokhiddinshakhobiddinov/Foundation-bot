@@ -1,0 +1,6 @@
+aiogram>=3.0.0
+gspread
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+pyparsing
